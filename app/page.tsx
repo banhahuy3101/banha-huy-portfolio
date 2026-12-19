@@ -28,14 +28,14 @@ export default function Home() {
 
           <TechStackIcons icons={techStack} />
 
-          <div className="grid md:grid-cols-2 gap-6 mb-12">
+          <div className="grid md:grid-cols-2 md:auto-rows-fr gap-6 mb-12">
             {[
               { title: "Mobile Frameworks", skills: skills.mobile, color: "blue" as const },
               { title: "Backend & API", skills: skills.backend, color: "purple" as const },
               { title: "Database & Services", skills: skills.database, color: "pink" as const },
               { title: "DevOps & Tools", skills: skills.devops, color: "indigo" as const }
             ].map((card, idx) => (
-              <div key={idx} className="group">
+              <div key={idx} className="group h-full">
                 <SkillCard title={card.title} skills={card.skills} color={card.color} />
               </div>
             ))}

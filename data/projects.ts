@@ -1,5 +1,12 @@
 export const projects = [
   {
+    name: "Padinha – HR & Time Attendance",
+    tech: "Flutter, BLoC, Laravel 12, PHP, MySQL, REST API (OpenAPI), Filament Admin, Laravel Passport, Laravel Reverb (WebSocket), Queues & Scheduled Jobs, RBAC, Firebase (FCM), Telegram, Geofencing, Biometric Auth, ABA KHQR",
+    role: "Full-Stack Developer",
+    description: "Built a multi-tenant HR and time-attendance SaaS for Cambodian SMEs end to end. Mobile: a Flutter app where employees clock in/out only inside a workplace geofence on a device-bound account, with biometric login and offline punch sync. Backend: a Laravel REST API and Filament admin panel on MySQL with tenant isolation, role-based access control, one multi-step approval engine for leave, overtime, corrections and shift swaps, queued notifications over push, email and Telegram, scheduled attendance jobs, and per-seat subscriptions paid via ABA KHQR. Covered by about 5,600 automated backend tests; published on Google Play and the App Store in English and Khmer.",
+    image: "/assets/work-padinha-web.png"
+  },
+  {
     name: "HongKong Shop",
     tech: "Flutter, GetX, RESTful API, Firebase, ABA/COD Payment Gateway",
     role: "Mobile Developer",
@@ -8,14 +15,14 @@ export const projects = [
   },
   {
     name: "HRMS NIPH",
-    tech: "Flutter/React Native",
+    tech: "Laravel, Flutter, BLoC State Management, Notifications, Firebase, Geofence Clock In/Out",
     role: "Mobile Developer",
     description: "Developed a secure HR management system for NIPH staff, focusing on attendance, leave requests, and document access with a user-friendly mobile interface.",
     image: "/assets/work-niph-hrms.png"
   },
   {
     name: "RCI Mobile App (V2)",
-    tech: "React Native, Local-First Sync, Notifications",
+    tech: "React Native, TypeScript, Redux Toolkit (RTK Query), Redux Persist, GraphQL (Apollo Client), SQLite Local-First Sync, NativeWind (Tailwind CSS), React Navigation, React Hook Form + Zod, Firebase (FCM, Crashlytics), Notifee, Sentry, Biometric Auth & Keychain, Maps & Geolocation, i18next, Jest",
     role: "Mobile Developer",
     description: "Built a high-performance loan management app for creators/reviewers, emphasizing offline capability (local-first) and data sync performance.",
     image: "/assets/work-fintrussh-rcimobile.png"
@@ -50,10 +57,10 @@ export const projects = [
   },
   {
     name: "Document Management",
-    tech: "Software Development, Project Coordination,Agile Methodologies, Stakeholder Communication, Scrum ,Resource Allocation",
+    tech: "Software Development, Project Coordination, Agile Methodologies, Stakeholder Communication, Scrum, Resource Allocation",
     role: "Project Coordinator",
     description: "Coordinated the development of a document management system, overseeing project timelines, stakeholder communication, and resource allocation.",
-    image: "/assets/work-document.png"
+    image: "/assets/work-document-v3.png"
   },
   {
     name: "NCA VHSG",
