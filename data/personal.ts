@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Banha Huy",
-  title: "Mobile Front End Developer",
-  description: "As a Mobile Developer with extensive experience architecting production-grade native and cross-platform applications in fintech, public health, and enterprise sectors. Currently at Wing Bank, I specialize in developing high-performance Flutter applications with secure authentication and real-time banking integrations. With a proven track record of publishing many apps, I combine technical expertise in state management and API integration with strategic skills in project coordination and BRD documentation. I am currently advancing my leadership capabilities by pursuing a Master of Information Technology Engineering.",
+  title: "System Developer",
+  description: "As a System Developer, I build complete systems end to end: Flutter and React Native mobile apps, Laravel back ends and REST APIs, admin panels, and the databases behind them, across fintech, HR, and enterprise sectors. At Wing Bank, I build an ERP system across mobile, backend, and web. I combine hands-on skills in system design, API integration, and state management with project coordination and BRD documentation, and I am pursuing a Master of Information Technology Engineering.",
   profileImage: "/assets/profile.jpg"
 };

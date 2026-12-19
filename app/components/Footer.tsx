@@ -12,8 +12,7 @@ export default function Footer() {
                         href={contact.href}
                         target={contact.external ? "_blank" : undefined}
                         rel={contact.external ? "noopener noreferrer" : undefined}
-                        download={contact.download}
-                        className={`px-6 py-3 ${contact.isDownload ? 'border-2 border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-300 hover:border-blue-600 hover:text-blue-600 dark:hover:border-blue-400 dark:hover:text-blue-400' : `bg-gradient-to-r ${contact.gradient} text-white`} rounded-full font-medium hover:shadow-lg transition-all hover:scale-105 inline-flex items-center gap-2`}
+                        className={`px-6 py-3 bg-gradient-to-r ${contact.gradient} text-white rounded-full font-medium hover:shadow-lg transition-all hover:scale-105 inline-flex items-center gap-2`}
                     >
                         <span className="text-xl">{contact.icon}</span>
                         <span>{contact.label}</span>

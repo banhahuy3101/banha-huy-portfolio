@@ -46,7 +46,7 @@ export default function SkillCard({ title, skills, color }: SkillCardProps) {
   const colors = colorClasses[color];
   
   return (
-    <div className={`relative bg-gradient-to-br ${colors.gradient} rounded-2xl p-[2px] group hover:scale-[1.02] transition-all duration-300`}>
+    <div className={`relative bg-gradient-to-br ${colors.gradient} rounded-2xl p-[2px] h-full group hover:scale-[1.02] transition-all duration-300`}>
       <div className={`bg-white dark:bg-slate-800 rounded-2xl p-8 h-full border ${colors.border} shadow-lg hover:shadow-2xl transition-all`}>
         <div className="flex items-center gap-3 mb-5">
           <span className="text-3xl group-hover:scale-110 transition-transform">{colors.icon}</span>

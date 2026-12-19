@@ -24,12 +24,5 @@ export const contacts = [
     label: "LinkedIn",
     gradient: "from-blue-700 to-indigo-700",
     external: true
-  },
-  {
-    href: "/assets/banha-huy-cv.pdf",
-    icon: "📄",
-    label: "Download Resume",
-    download: "banha-huy-cv.pdf",
-    isDownload: true
   }
 ];
