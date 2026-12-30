@@ -15,5 +15,6 @@ export const techStack = [
   { src: "/assets/figma-svgrepo-com.svg", alt: "Figma", label: "Figma" },
   { src: "/assets/git-svgrepo-com.svg", alt: "Git", label: "Git" },
   { src: "/assets/github-icon.svg", alt: "GitHub", label: "GitHub" },
-  { src: "/assets/gitlab-icon.svg", alt: "GitLab", label: "GitLab" }
+  { src: "/assets/gitlab-icon.svg", alt: "GitLab", label: "GitLab" },
+  { src: "/assets/docker-logo.png", alt: "Docker", label: "Docker" }
 ];
