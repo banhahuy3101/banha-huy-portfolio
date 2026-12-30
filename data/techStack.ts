@@ -2,6 +2,7 @@ export const techStack = [
   { src: "/assets/flutter-svgrepo-com.svg", alt: "Flutter", label: "Flutter" },
   { src: "/assets/react-svgrepo-com.svg", alt: "React Native", label: "React Native" },
   { src: "/assets/react-svgrepo-com.svg", alt: "React.js", label: "React.js" },
+  { src: "/assets/vue-icon.svg", alt: "Vue.js", label: "Vue.js" },
   { src: "/assets/nextjs-svgrepo-com.svg", alt: "Next.js", label: "Next.js" },
   { src: "/assets/dart-svgrepo-com.svg", alt: "Dart", label: "Dart" },
   { src: "/assets/laravel-svgrepo-com.svg", alt: "Laravel", label: "Laravel" },
