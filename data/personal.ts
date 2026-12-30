@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Banha Huy",
-  title: "System Developer",
-  description: "As a System Developer, I build complete systems end to end: Flutter and React Native mobile apps, Laravel back ends and REST APIs, admin panels, and the databases behind them, across fintech, HR, and enterprise sectors. At Wing Bank, I build an ERP system across mobile, backend, and web. I combine hands-on skills in system design, API integration, and state management with project coordination and BRD documentation, and I am pursuing a Master of Information Technology Engineering.",
+  title: "Senior Software Developer",
+  description: "Senior Software Developer with 5 years of experience building complete systems: Flutter and React Native mobile apps, Laravel and Spring Boot back ends, REST APIs, web admin panels, and the databases behind them. At TITB, I build an ERP HR system and lead projects from planning through code review and deployment. Earlier roles in application support and project coordination taught me to work closely with users and stakeholders. I am pursuing a Master of Information Technology Engineering.",
   profileImage: "/assets/profile.jpg"
 };

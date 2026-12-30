@@ -1,25 +1,22 @@
 export const experiences = [
   {
-    title: "Mobile Front End Developer",
-    company: "Wing Bank",
-    period: "November 2025 - Present",
+    title: "Senior Software Developer",
+    company: "TITB",
+    period: "May 2025 - Present",
     achievements: [
-      "Build an ERP system across mobile, backend, and web.",
-      "Develop high-performance mobile apps with clean state management.",
-      "Build backend services and RESTful APIs for the ERP.",
-      "Develop the ERP web app and admin dashboards.",
-      "Ensure code quality through unit tests and code reviews.",
-      "Monitor production stability and fix root causes of crashes.",
-      "Work with designers, backend, QA, and product owners.",
-      "Mentor junior developers and interns.",
-      "Own the mobile release cycle on App Store and Play Store.",
-      "Apply mobile security: biometrics, secure storage, RSA/AES encryption, and hashing."
+      "Develop a cross-platform HR ERP system (web, mobile, and API) featuring geofenced and biometric attendance tracking.",
+      "Design automated approval workflows for leave requests, overtime, and attendance adjustments.",
+      "Implement role-based access control (RBAC) to manage user permissions and data visibility.",
+      "Configure automated multi-channel alerts via push notifications, email, and Telegram.",
+      "Define project scope and schedules while leading the team through every phase of the SDLC.",
+      "Manage code reviews and mobile and web application deployment.",
+      "Deliver user training and provide ongoing technical support."
     ]
   },
   {
     title: "Application Support Officer",
     company: "Wing Bank",
-    period: "November 2024 - November 2025",
+    period: "November 2024 - May 2025",
     achievements: [
       "Provide front-line support and handle critical escalations.",
       "Find root causes and fix recurring incidents.",

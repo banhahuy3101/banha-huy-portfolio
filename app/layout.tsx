@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BanHa Huy - System Developer Portfolio",
-  description: "Portfolio of BanHa Huy, a System Developer building mobile apps, back ends, and APIs with Flutter, React Native, and Laravel",
+  title: "BanHa Huy - Senior Software Developer Portfolio",
+  description: "Portfolio of BanHa Huy, a Senior Software Developer building mobile apps, back ends, and APIs with Flutter, React Native, and Laravel",
   icons: {
     icon: "/assets/my-profile.svg",
   },
